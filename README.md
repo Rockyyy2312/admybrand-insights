@@ -29,6 +29,12 @@ A modern, responsive analytics dashboard built with Next.js, TypeScript, Tailwin
 4. **Conversion Sources**: Donut chart displaying traffic sources
 5. **Campaign Table**: Interactive table with sorting, filtering, and pagination
 
+## 🌐 Live Deployment
+
+The project is live and can be accessed at:
+
+🔗 [https://admybrand-insights-ruby.vercel.app/dashboard](https://admybrand-insights-ruby.vercel.app/dashboard)
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -158,6 +164,28 @@ If you encounter any issues:
 2. **Check dependencies**: Ensure all packages are properly installed
 3. **Verify data**: Check that all JSON files are properly formatted
 4. **Console errors**: Check browser console for any JavaScript errors
+
+## 🤖 AI Assistance Used
+
+This project was developed with the support of multiple AI tools to streamline the process, debug faster, and enhance UI/UX:
+
+- **ChatGPT (GPT-4)** via ChatGPT :
+  - Helped in building modular components using TypeScript
+  - Debugged complex chart rendering issues
+  - Suggested responsive Tailwind CSS styles
+  - Wrote code snippets and error-handling logic
+
+- **Google Gemini**:
+  - Assisted in optimizing component structure
+  - Provided insights on Framer Motion usage
+  - Helped simplify nested layout logic
+
+- **Cursor AI (AI Coding Editor)**:
+  - Offered live AI pair programming features
+  - Refactored code intelligently on the go
+  - Auto-completed logic based on project context
+
+> These tools significantly boosted productivity, fixed bugs quickly, and allowed the team to focus more on design, data visualization, and seamless UX.
 
 ---
 
