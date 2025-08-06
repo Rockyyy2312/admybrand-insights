@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Summer Sale Campaign",
+    "date": "2024-01-15",
+    "budget": 50000,
+    "roi": 3.2,
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Brand Awareness Drive",
+    "date": "2024-01-10",
+    "budget": 75000,
+    "roi": 2.8,
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "Product Launch",
+    "date": "2024-01-05",
+    "budget": 100000,
+    "roi": 4.1,
+    "status": "completed"
+  },
+  {
+    "id": 4,
+    "name": "Holiday Special",
+    "date": "2023-12-20",
+    "budget": 60000,
+    "roi": 3.5,
+    "status": "completed"
+  },
+  {
+    "id": 5,
+    "name": "Customer Retention",
+    "date": "2023-12-15",
+    "budget": 45000,
+    "roi": 2.9,
+    "status": "completed"
+  },
+  {
+    "id": 6,
+    "name": "New Market Entry",
+    "date": "2023-12-10",
+    "budget": 120000,
+    "roi": 1.8,
+    "status": "paused"
+  },
+  {
+    "id": 7,
+    "name": "Influencer Partnership",
+    "date": "2023-12-05",
+    "budget": 35000,
+    "roi": 4.5,
+    "status": "completed"
+  },
+  {
+    "id": 8,
+    "name": "Mobile App Promotion",
+    "date": "2023-11-30",
+    "budget": 80000,
+    "roi": 3.7,
+    "status": "active"
+  }
+]

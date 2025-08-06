@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Revenue",
+    "value": "₹12.5M",
+    "change": "+27.6%",
+    "changeType": "positive",
+    "gradient": "bg-gradient-to-br from-emerald-600 to-emerald-700"
+  },
+  {
+    "title": "Users",
+    "value": "45.7K",
+    "change": "+17.3%",
+    "changeType": "positive",
+    "gradient": "bg-gradient-to-br from-blue-600 to-blue-700"
+  },
+  {
+    "title": "Conversion",
+    "value": "3.2%",
+    "change": "+14.3%",
+    "changeType": "positive",
+    "gradient": "bg-gradient-to-br from-purple-600 to-purple-700"
+  },
+  {
+    "title": "Growth",
+    "value": "12.5%",
+    "change": "+40.4%",
+    "changeType": "positive",
+    "gradient": "bg-gradient-to-br from-pink-600 to-pink-700"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  { "month": "Jan", "value": 32000 },
+  { "month": "Feb", "value": 34500 },
+  { "month": "Mar", "value": 36500 },
+  { "month": "Apr", "value": 38945 },
+  { "month": "May", "value": 41200 },
+  { "month": "Jun", "value": 42800 },
+  { "month": "Jul", "value": 45678 },
+  { "month": "Aug", "value": 47200 },
+  { "month": "Sep", "value": 48900 },
+  { "month": "Oct", "value": 50200 },
+  { "month": "Nov", "value": 51800 },
+  { "month": "Dec", "value": 53500 }
+]
